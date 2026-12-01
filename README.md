@@ -14,7 +14,8 @@
 
 Проверьте папку игры и версии клиента и лаунчера. Для отката закройте игру и лаунчер и нажмите «Откатить» в установщике. После отката при необходимости выберите English в официальном лаунчере. Если найдёте баг, напишите в Telegram **@mufinwork**.
 
-## Скриншоты
+<details>
+<summary>Показать скриншоты</summary>
 <img width="1386" height="812" alt="Снимок экрана 2026-12-01 111921 — копия" src="https://github.com/user-attachments/assets/818879ca-d93f-4771-8fe2-1547887f07e1" />
 <img width="1384" height="812" alt="Снимок экрана 2026-12-01 111933 — копия" src="https://github.com/user-attachments/assets/6f650a89-193f-45ae-8f31-b4009adf1da9" />
 <img width="1919" height="1079" alt="Снимок экрана 2026-12-01 112943 — копия" src="https://github.com/user-attachments/assets/dbab2e67-9cb7-4773-8269-f6f7d092d433" />
@@ -27,4 +28,4 @@
 <img width="1919" height="1079" alt="Снимок экрана 2026-12-01 113033 — копия" src="https://github.com/user-attachments/assets/2f6be8d9-eb99-421b-a3c2-7ba29c2267f1" />
 <img width="1919" height="1079" alt="Снимок экрана 2026-12-01 113055 — копия" src="https://github.com/user-attachments/assets/c6550e7c-1db1-4402-8bd9-372876fd4f17" />
 <img width="1916" height="1079" alt="Снимок экрана 2026-12-01 113046 — копия" src="https://github.com/user-attachments/assets/a6064903-7590-4b93-87e0-957b67445892" />
-
+</details>
