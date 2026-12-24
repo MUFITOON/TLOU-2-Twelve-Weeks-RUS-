@@ -1,3 +1,4 @@
+Русификатор фанатского мода twelve weeks на TLOU 2
 
 Автор — MUFITOON, Telegram @mufinwork. 
 Скачать последнюю версию русификатора
